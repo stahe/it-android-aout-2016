@@ -1,0 +1,1831 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Introduzione alla programmazione per tablet Android con Android Studio">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/it-android-aout-2016/appendici.html">
+      
+      
+        <link rel="prev" href="compito-2---controllo-di-arduino-con-un-tablet-android.html">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>6. Appendici - Introduzione alla programmazione per tablet Android con Android Studio</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Introduzione alla programmazione per tablet Android con Android Studio";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#6-appendici" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Introduzione alla programmazione per tablet Android con Android Studio" class="md-header__button md-logo" aria-label="Introduzione alla programmazione per tablet Android con Android Studio" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Introduzione alla programmazione per tablet Android con Android Studio
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              6. Appendici
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Passa alla modalità scura"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Passa alla modalità scura" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Passa alla modalità chiara"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Passa alla modalità chiara" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/it-android-aout-2016" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Introduzione alla programmazione per tablet Android con Android Studio" class="md-nav__button md-logo" aria-label="Introduzione alla programmazione per tablet Android con Android Studio" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Introduzione alla programmazione per tablet Android con Android Studio
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/it-android-aout-2016" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Benvenuti
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="imparare-la-programmazione-android.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Imparare la programmazione Android
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="scheletro-di-un-client-android-che-comunica-con-un-servizio-web--json.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Scheletro di un client Android che comunica con un servizio web / JSON
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="caso-di-studio---gestione-degli-appuntamenti.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Caso di studio - Gestione degli appuntamenti
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="compito-1-gestione-di-base-delle-buste-paga.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Compito 1: Gestione di base delle buste paga
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="compito-2---controllo-di-arduino-con-un-tablet-android.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Compito 2 - Controllo di Arduino con un tablet Android
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Appendici
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="appendici.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Appendici
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#61-installazione-dellide-arduino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1. Installazione dell&#x27;IDE Arduino
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#62-installazione-del-driver-arduino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2. Installazione del driver Arduino
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#63-test-dellide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3. Test dell&#x27;IDE
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#64-connessione-di-rete-di-arduino" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.4. Connessione di rete di Arduino
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#65-test-di-unapplicazione-di-rete" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.5. Test di un&#x27;applicazione di rete
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#66-la-libreria-ajson" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.6. La libreria aJson
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#67-il-tablet-android" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.7. Il tablet Android
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#68-installazione-di-un-jdk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.8. Installazione di un JDK
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#69-installazione-del-gestore-dellemulatore-genymotion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.9. Installazione del gestore dell&#x27;emulatore Genymotion
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#610-installazione-di-maven" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.10. Installazione di Maven
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#611-installazione-dellide-android-studio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.11. Installazione dell&#x27;IDE Android Studio
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#612-utilizzo-degli-esempi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.12. Utilizzo degli esempi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#613-installazione-del-plugin-chrome-advanced-rest-client" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.13. Installazione del plugin Chrome [Advanced Rest Client]
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#614-gestione-di-oggetti-json-in-java" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.14. Gestione di oggetti JSON in Java
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#615-installazione-di-wampserver" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.15. Installazione di [ WampServer]
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p><a id="refheading191902103626402"></a></p>
+<h1 id="6-appendici">6. <span style="color: #365f91">Appendici</span></h1>
+<p><span style="color: #000000"><a id="refheading472751712028290"></a>Qui spieghiamo come installare gli strumenti utilizzati in questo documento su macchine con Windows da 7 a 10. Il lettore dovrebbe adattare queste istruzioni al proprio ambiente.</span></p>
+<p><a id="refheading397078041079301"></a>
+<a id="annexes"></a></p>
+<h2 id="61-installazione-dellide-arduino">6.1. <span style="color: #4f81bd">Installazione dell&#x27;IDE Arduino</span></h2>
+<p>Il sito web ufficiale di Arduino è [http://www.arduino.cc/]. Qui troverai l&#x27;IDE di sviluppo per Arduino [http://arduino.cc/en/Main/Software]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000D9000000C288A7FBBA.png" width="152" height="136" style="display:inline-block; margin:4px;width:4.02cm;height:3.595cm;" class="odt-zoomable" data-zoom-src="images/10000000000000D9000000C288A7FBBA.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000B200000172FAB58CD1.png" width="125" height="259" style="display:inline-block; margin:4px;width:3.3cm;height:6.86cm;" class="odt-zoomable" data-zoom-src="images/10000000000000B200000172FAB58CD1.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>Il file scaricato [1] è un file ZIP che, una volta estratto, crea la struttura di directory [2]. È possibile avviare l&#x27;IDE facendo doppio clic sul file eseguibile [3].</p>
+<p><a id="refheading33719961377870"></a></p>
+<h2 id="62-installazione-del-driver-arduino">6.2. <span style="color: #4f81bd">Installazione del driver Arduino</span></h2>
+<p>Affinché l&#x27;IDE possa comunicare con un Arduino, quest&#x27;ultimo deve essere riconosciuto dal PC host. A tal fine, procedere come segue:</p>
+<ul>
+  <li>Collegare l&#x27;Arduino a una porta USB del computer host;
+  </li>
+  <li>Il sistema tenterà quindi di trovare il driver per il nuovo dispositivo USB. Non lo troverà. È quindi necessario specificare che il driver si trova sul disco in <b>&lt;arduino&gt;/drivers</b>, dove &lt;arduino&gt; è la cartella di installazione dell&#x27;IDE di Arduino. 
+  </li>
+</ul>
+<p><a id="refheading33721961377870"></a></p>
+<h2 id="63-test-dellide">6.3. <span style="color: #4f81bd">Test dell&#x27;IDE</span></h2>
+<p>Per testare l&#x27;IDE, segui questi passaggi:</p>
+<ul>
+  <li>Avvia l&#x27;IDE;
+  </li>
+  <li>collegare Arduino al PC tramite il cavo USB. Per ora, non includere la scheda di rete;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000025F000000C2762AEE05.png" width="395" height="126" style="display:inline-block; margin:4px;width:10.44cm;height:3.337cm;" class="odt-zoomable" data-zoom-src="images/100000000000025F000000C2762AEE05.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000018D000000663E265D33.png" width="258" height="66" style="display:inline-block; margin:4px;width:6.83cm;height:1.755cm;" class="odt-zoomable" data-zoom-src="images/100000000000018D000000663E265D33.png" /></td></tr></table>
+
+<ul>
+  <li>in [1], seleziona il tipo di scheda Arduino collegata alla porta USB;
+  </li>
+  <li>in [2], specificare la porta USB a cui è collegato l&#x27;Arduino. Per scoprirlo, scollegare l&#x27;Arduino e prendere nota delle porte. Ricollegarlo e controllare nuovamente le porte: quella che è stata aggiunta è la porta dell&#x27;Arduino;
+  </li>
+</ul>
+
+<p>Esegui alcuni degli esempi inclusi nell&#x27;IDE:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000263000000C949BE4591.png" width="397" height="131" style="display:inline-block; margin:4px;width:10.509cm;height:3.457cm;" class="odt-zoomable" data-zoom-src="images/1000000000000263000000C949BE4591.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>L&#x27;esempio viene caricato e visualizzato:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000217000001FA96EABE38.png" width="375" height="354" style="display:inline-block; margin:4px;width:9.91cm;height:9.373cm;" class="odt-zoomable" data-zoom-src="images/1000000000000217000001FA96EABE38.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>Gli esempi inclusi nell&#x27;IDE sono molto istruttivi e ben commentati. Il codice Arduino è scritto in C e si compone di due parti distinte:</p>
+<ul>
+  <li>una funzione [<b>setup</b>] che viene eseguita una volta all&#x27;avvio dell&#x27;applicazione, sia quando viene &quot;caricata&quot; dal PC host su Arduino, sia quando l&#x27;applicazione è già presente su Arduino e viene premuto il pulsante [Reset]. È qui che si inserisce il codice di inizializzazione dell&#x27;applicazione;
+  </li>
+  <li>una funzione [<b>loop</b>] che viene eseguita continuamente (ciclo infinito). È qui che va inserito il nucleo dell&#x27;applicazione.
+  </li>
+</ul>
+
+<p>Qui,</p>
+<ul>
+  <li>la funzione [setup] configura il pin 13 come uscita;
+  </li>
+  <li>la funzione [loop] lo accende e lo spegne ripetutamente: il LED si accende e si spegne ogni secondo.
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000DB0000008DABE29F35.png" width="153" height="99" style="display:inline-block; margin:4px;width:4.06cm;height:2.614cm;" class="odt-zoomable" data-zoom-src="images/10000000000000DB0000008DABE29F35.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>Il programma visualizzato viene caricato su Arduino utilizzando il pulsante [1]. Una volta caricato, il programma viene eseguito e il LED 13 inizia a lampeggiare all&#x27;infinito.</p>
+<p><a id="refheading33723961377870"></a></p>
+<h2 id="64-connessione-di-rete-di-arduino">6.4. <span style="color: #4f81bd">Connessione di rete di Arduino</span></h2>
+<p>Gli Arduino e il PC host devono trovarsi sulla stessa rete privata:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003A5000001079D693529.png" width="467" height="132" style="display:inline-block; margin:4px;width:12.344cm;height:3.48cm;" class="odt-zoomable" data-zoom-src="images/10000000000003A5000001079D693529.png" /></td></tr></table>
+
+<p>Se c&#x27;è un solo Arduino, può essere collegato al PC host utilizzando un semplice cavo RJ-45. Se ce ne sono più di uno, il PC host e gli Arduino saranno collegati alla stessa rete tramite un mini-hub.</p>
+<p>Il PC host e gli Arduino saranno inseriti nella rete privata <strong>192.168.2.x</strong>.</p>
+<ul>
+  <li>Gli indirizzi IP degli Arduino sono impostati dal codice sorgente. Vedremo come;
+  </li>
+  <li>L&#x27;indirizzo IP del computer host può essere impostato come segue:
+  </li>
+</ul>
+
+<ul>
+  <li>Vai su [Pannello di controllo\Rete e Internet\Centro connessioni di rete e condivisione]:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002CB0000018F68EC5235.png" width="500" height="279" style="display:inline-block; margin:4px;width:13.24cm;height:7.387cm;" class="odt-zoomable" data-zoom-src="images/10000000000002CB0000018F68EC5235.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>In [1], segui il link [Connessione alla rete locale]
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000179000001C79DD9B237.png" width="264" height="318" style="display:inline-block; margin:4px;width:6.98cm;height:8.424cm;" class="odt-zoomable" data-zoom-src="images/1000000000000179000001C79DD9B237.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001BD00000173CD5E97D9.png" width="311" height="260" style="display:inline-block; margin:4px;width:8.241cm;height:6.87cm;" class="odt-zoomable" data-zoom-src="images/10000000000001BD00000173CD5E97D9.png" /></td></tr></table>
+
+<ul>
+  <li>In [2], visualizzare le proprietà della connessione;
+  </li>
+  <li>In [4], visualizza le proprietà IPv4 [3] della connessione;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000197000001C87B84023F.png" width="285" height="319" style="display:inline-block; margin:4px;width:7.541cm;height:8.449cm;" class="odt-zoomable" data-zoom-src="images/1000000000000197000001C87B84023F.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>In [5], assegnare l&#x27;indirizzo IP [192.168.2.1] al computer host;
+  </li>
+  <li>in [6], assegnare la subnet mask [255.255.255.0] alla rete;
+  </li>
+  <li>confermare tutto in [7].
+  </li>
+</ul>
+<p><a id="refheading33725961377870"></a></p>
+<h2 id="65-test-di-unapplicazione-di-rete">6.5. <span style="color: #4f81bd">Test di un&#x27;applicazione di rete</span></h2>
+<p>Utilizzando l&#x27;IDE, caricare l&#x27;esempio [Esempi / Ethernet / WebServer]:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content">/*</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  Web Server</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> A simple web server that shows the value of the analog input pins.</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> using an Arduino Wiznet Ethernet shield. </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> Circuit:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> * Ethernet shield attached to pins 10, 11, 12, 13</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> * Analog inputs attached to pins A0 through A5 (optional)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> created 18 Dec 2009</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> by David A. Mellis</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> modified 9 Apr 2012</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> by Tom Igoe</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> */</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">#include &lt;SPI.h&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">#include &lt;Ethernet.h&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// Enter a MAC address and IP address for your controller below.</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// The IP address will be dependent on your local network:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">byte</span><span style="color:#008080"> </span><span style="color:#000000">mac[]</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">{</span><span style="color:#008080"> </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000080">0xDE</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">0xAD</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">0xBE</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">0xEF</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">0xFE</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">0xED</span><span style="color:#008080"> </span><span style="color:#000000">};</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">IPAddress</span><span style="color:#008080"> </span><span style="color:#000000">ip(</span><span style="color:#000080">192</span><span style="color:#000000">,</span><span style="color:#000080">168</span><span style="color:#000000">,</span><span style="color:#000080">1</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">177</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// Initialize the Ethernet server library</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// with the IP address and port you want to use </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// (port 80 is default for HTTP):</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">EthernetServer</span><span style="color:#008080"> </span><span style="color:#000000">server(</span><span style="color:#000080">80</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">void</span><span style="color:#008080"> </span><span style="color:#000000">setup()</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> <span style="color:#008080">// Open serial communications and wait for port to open:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">Serial.begin(</span><span style="color:#000080">9600</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">   </span><span style="font-weight:bold;color:#000000">while</span><span style="color:#008080"> </span><span style="color:#000000">(!Serial)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">;</span><span style="color:#008080"> </span><span style="font-style:italic;color:#008000">// wait for serial port to connect. Needed for Leonardo only</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// start the Ethernet connection and the server:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">Ethernet.begin(mac,</span><span style="color:#008080"> </span><span style="color:#000000">ip);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">server.begin();</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">Serial.print(</span><span style="color:#800000">&quot;server is at &quot;</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">Serial.println(Ethernet.localIP());</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">void</span><span style="color:#008080"> </span><span style="color:#000000">loop()</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// listen for incoming clients</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">EthernetClient</span><span style="color:#008080"> </span><span style="color:#000000">client</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">server.available();</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(client)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">Serial.println(</span><span style="color:#800000">&quot;new client&quot;</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008080">// an http request ends with a blank line</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">boolean</span><span style="color:#008080"> </span><span style="color:#000000">currentLineIsBlank</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">true</span><span style="color:#000000">;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">while</span><span style="color:#008080"> </span><span style="color:#000000">(client.connected())</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">      </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(client.available())</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">        </span><span style="font-weight:bold;color:#000000">char</span><span style="color:#008080"> </span><span style="color:#000000">c</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">client.read();</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">        </span><span style="color:#000000">Serial.write(c);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008080">// if you&#x27;ve gotten to the end of the line (received a newline</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008080">// character) and the line is blank, the http request has ended,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008080">// so you can send a reply</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">        </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(c</span><span style="color:#008080"> </span><span style="color:#000000">==</span><span style="color:#008080"> </span><span style="color:#000000">&#x27;\n&#x27;</span><span style="color:#008080"> </span><span style="color:#000000">&amp;&amp;</span><span style="color:#008080"> </span><span style="color:#000000">currentLineIsBlank)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">          <span style="color:#008080">// send a standard http response header</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">          </span><span style="color:#000000">client.println(</span><span style="color:#800000">&quot;HTTP/1.1 200 OK&quot;</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">          </span><span style="color:#000000">client.println(</span><span style="color:#800000">&quot;Content-Type: text/html&quot;</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">          </span><span style="color:#000000">client.println(</span><span style="color:#800000">&quot;Connection: close&quot;</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">          </span><span style="color:#000000">client.println();</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">          </span><span style="color:#000000">client.println(</span><span style="color:#800000">&quot;&lt;!DOCTYPE HTML&gt;&quot;</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">          </span><span style="color:#000000">client.println(</span><span style="color:#800000">&quot;&lt;html&gt;&quot;</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                    <span style="color:#008080">// add a meta refresh tag, so the browser pulls again every 5 seconds:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">          </span><span style="color:#000000">client.println(</span><span style="color:#800000">&quot;&lt;meta http-equiv=\&quot;refresh\&quot; content=\&quot;5\&quot;&gt;&quot;</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">          <span style="color:#008080">// output the value of each analog input pin</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">          </span><span style="font-weight:bold;color:#000000">for</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="font-weight:bold;color:#000000">int</span><span style="color:#008080"> </span><span style="color:#000000">analogChannel</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000080">0</span><span style="color:#000000">;</span><span style="color:#008080"> </span><span style="color:#000000">analogChannel</span><span style="color:#008080"> </span><span style="color:#000000">&lt;</span><span style="color:#008080"> </span><span style="color:#000080">6</span><span style="color:#000000">;</span><span style="color:#008080"> </span><span style="color:#000000">analogChannel++)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">            </span><span style="font-weight:bold;color:#000000">int</span><span style="color:#008080"> </span><span style="color:#000000">sensorReading</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">analogRead(analogChannel);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">            </span><span style="color:#000000">client.print(</span><span style="color:#800000">&quot;analog input &quot;</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">            </span><span style="color:#000000">client.print(analogChannel);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">            </span><span style="color:#000000">client.print(</span><span style="color:#800000">&quot; is &quot;</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">            </span><span style="color:#000000">client.print(sensorReading);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">            </span><span style="color:#000000">client.println(</span><span style="color:#800000">&quot;&lt;br /&gt;&quot;</span><span style="color:#000000">);</span><span style="color:#008080">       </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">          </span><span style="color:#000000">}</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">          </span><span style="color:#000000">client.println(</span><span style="color:#800000">&quot;&lt;/html&gt;&quot;</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">          </span><span style="font-weight:bold;color:#000000">break</span><span style="color:#000000">;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">        </span><span style="color:#000000">}</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">        </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(c</span><span style="color:#008080"> </span><span style="color:#000000">==</span><span style="color:#008080"> </span><span style="color:#000000">&#x27;\n&#x27;)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">          <span style="color:#008080">// you&#x27;re starting a new line</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">          </span><span style="color:#000000">currentLineIsBlank</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">true</span><span style="color:#000000">;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">        </span><span style="color:#000000">}</span><span style="color:#008080"> </span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">        </span><span style="font-weight:bold;color:#000000">else</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(c</span><span style="color:#008080"> </span><span style="color:#000000">!=</span><span style="color:#008080"> </span><span style="color:#000000">&#x27;\r&#x27;)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">          <span style="color:#008080">// you&#x27;ve gotten a character on the current line</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">          </span><span style="color:#000000">currentLineIsBlank</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">false</span><span style="color:#000000">;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">        </span><span style="color:#000000">}</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">      </span><span style="color:#000000">}</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">}</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008080">// give the web browser time to receive the data</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">delay(</span><span style="color:#000080">1</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008080">// close the connection:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">client.stop();</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">Serial.println(</span><span style="color:#800000">&quot;client disconnected&quot;</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
+</code></pre></div>
+
+<p>Questa applicazione crea un server web sulla porta 80 (riga 30) all&#x27;indirizzo IP specificato alla riga 25. L&#x27;indirizzo MAC alla riga 23 è l&#x27;indirizzo MAC specificato sulla scheda di rete di Arduino.</p>
+<p>La funzione [setup] inizializza il server web:</p>
+<ul>
+  <li>riga 34: inizializza la porta seriale su cui l&#x27;applicazione registrerà i dati. Monitoreremo questi log;
+  </li>
+  <li>riga 41: viene inizializzato il nodo TCP/IP (IP, porta);
+  </li>
+  <li>riga 42: il server della riga 30 viene avviato su questo nodo di rete;
+  </li>
+  <li>righe 43–44: registra l&#x27;indirizzo IP del server web;
+  </li>
+</ul>
+
+<p>La funzione [loop] implementa il server web:</p>
+<ul>
+  <li>riga 50: se un client si connette al server web, <i>[server].available </i>restituisce quel client; altrimenti, restituisce <i>null</i>;
+  </li>
+  <li>riga 51: se il client non è <i>null</i>;
+  </li>
+  <li>riga 55: finché il client è connesso;
+  </li>
+  <li>riga 56: <i>[client].available </i>è vero se il client ha inviato dei caratteri. Questi vengono memorizzati in un buffer. <i>[client].available </i>restituisce vero finché questo buffer non è vuoto;
+  </li>
+  <li>riga 57: viene letto un carattere inviato dal client;
+  </li>
+  <li>riga 58: questo carattere viene visualizzato nella console di log;
+  </li>
+  <li>riga 62: Nel protocollo HTTP, il client e il server si scambiano righe di testo. 
+    <ul>
+      <li>Il client invia una richiesta HTTP al server web inviando una serie di righe di testo che terminano con una riga vuota;
+      </li>
+      <li>il server risponde quindi al client inviando una risposta e chiudendo la connessione;
+      </li>
+    </ul>
+  </li>
+</ul>
+
+<p>Riga 62: il server non fa nulla con le intestazioni HTTP che riceve dal client. Si limita ad attendere la riga vuota: una riga contenente solo il carattere <strong>\n</strong>;</p>
+<ul>
+  <li>Righe 64–67: Il server invia al client le righe di testo standard del protocollo HTTP. Esse terminano con una riga vuota (riga 67);
+  </li>
+  <li>A partire dalla riga 68, il server invia un documento al proprio client. Questo documento è generato dinamicamente dal server ed è in formato HTML (righe 68–69);
+  </li>
+  <li>riga 71: una riga HTML speciale che indica al browser del client di aggiornare la pagina ogni 5 secondi. In questo modo, il browser richiederà la stessa pagina ogni 5 secondi;
+  </li>
+  <li>Righe 73–80: il server invia i valori dei 6 ingressi analogici di Arduino al browser del client;
+  </li>
+  <li>riga 81: il documento HTML viene chiuso;
+  </li>
+  <li>riga 82: usciamo dal ciclo <i>while </i>della riga 55;
+  </li>
+  <li>riga 97: la connessione con il client viene chiusa;
+  </li>
+  <li>riga 98: l&#x27;evento viene registrato nella console di log;
+  </li>
+  <li>riga 100: torniamo all&#x27;inizio della funzione <b>loop</b>: il server riprenderà ad ascoltare i client. Abbiamo detto che il browser del client richiederebbe la stessa pagina ogni 5 secondi. Il server sarà pronto a rispondere di nuovo.
+  </li>
+</ul>
+
+<p>Modifica il codice alla riga 25 per includere l&#x27;indirizzo IP del tuo Arduino, ad esempio:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>IPAddress ip(192,168,2,2);
+</code></pre></div>
+<p>Carica il programma su Arduino. Avvia la console di log (Ctrl-M) (M maiuscola):</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000CA00000075F4A99959.png" width="141" height="82" style="display:inline-block; margin:4px;width:3.739cm;height:2.166cm;" class="odt-zoomable" data-zoom-src="images/10000000000000CA00000075F4A99959.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000F5000000EA1755651A.png" width="172" height="164" style="display:inline-block; margin:4px;width:4.54cm;height:4.336cm;" class="odt-zoomable" data-zoom-src="images/10000000000000F5000000EA1755651A.png" /></td></tr></table>
+
+<ul>
+  <li>in [1], la console di log. Il server è stato avviato;
+  </li>
+  <li>in [2], utilizzando un browser, richiediamo l&#x27;indirizzo IP di Arduino. Qui, [192.168.2.2] viene tradotto per impostazione predefinita in [http://198.162.2.2:80];
+  </li>
+  <li>in [3], le informazioni inviate dal server web. Se si visualizza il codice sorgente della pagina del browser, si ottiene:
+  </li>
+</ul>
+
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-1-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-1-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-1-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-1-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-1-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-1-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-1-10">10</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="cp">&lt;!DOCTYPE HTML&gt;</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="p">&lt;</span><span class="nt">meta</span> <span class="na">http-equiv</span><span class="o">=</span><span class="s">&quot;refresh&quot;</span> <span class="na">content</span><span class="o">=</span><span class="s">&quot;5&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4"></a>analog input 0 is 1023<span class="p">&lt;</span><span class="nt">br</span> <span class="p">/&gt;</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5"></a>analog input 1 is 1023<span class="p">&lt;</span><span class="nt">br</span> <span class="p">/&gt;</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6"></a>analog input 2 is 727<span class="p">&lt;</span><span class="nt">br</span> <span class="p">/&gt;</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7"></a>analog input 3 is 543<span class="p">&lt;</span><span class="nt">br</span> <span class="p">/&gt;</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8"></a>analog input 4 is 395<span class="p">&lt;</span><span class="nt">br</span> <span class="p">/&gt;</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9"></a>analog input 5 is 310<span class="p">&lt;</span><span class="nt">br</span> <span class="p">/&gt;</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div></td></tr></table></div>
+<p>Qui possiamo vedere le righe di testo inviate dal server. Sul lato Arduino, la console di log visualizza ciò che il client gli invia:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-2-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-2-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-2-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-2-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-2-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-2-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-2-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-2-10">10</a></span>
+<span class="normal"><a href="#__codelineno-2-11">11</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="n">new</span> <span class="n">client</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="n">GET</span> <span class="o">/</span><span class="n">favicon</span><span class="o">.</span><span class="n">ico</span> <span class="n">HTTP</span><span class="o">/</span><span class="mf">1.1</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="n">Host</span><span class="p">:</span> <span class="mf">192.168.2.2</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="n">Connection</span><span class="p">:</span> <span class="n">keep</span><span class="o">-</span><span class="n">alive</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5"></a><span class="n">Accept</span><span class="p">:</span> <span class="o">*/*</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6"></a><span class="n">User</span><span class="o">-</span><span class="n">Agent</span><span class="p">:</span> <span class="n">Mozilla</span><span class="o">/</span><span class="mf">5.0</span> <span class="p">(</span><span class="n">Windows</span> <span class="n">NT</span> <span class="mf">6.2</span><span class="p">;</span> <span class="n">WOW64</span><span class="p">)</span> <span class="n">AppleWebKit</span><span class="o">/</span><span class="mf">537.22</span> <span class="p">(</span><span class="n">KHTML</span><span class="p">,</span> <span class="n">like</span> <span class="n">Gecko</span><span class="p">)</span> <span class="n">Chrome</span><span class="o">/</span><span class="mf">25.0.1364.172</span> <span class="n">Safari</span><span class="o">/</span><span class="mf">537.22</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Encoding</span><span class="p">:</span> <span class="n">gzip</span><span class="p">,</span><span class="n">deflate</span><span class="p">,</span><span class="n">sdch</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Language</span><span class="p">:</span> <span class="n">fr</span><span class="o">-</span><span class="n">FR</span><span class="p">,</span><span class="n">fr</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span><span class="n">en</span><span class="o">-</span><span class="n">US</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.6</span><span class="p">,</span><span class="n">en</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.4</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Charset</span><span class="p">:</span> <span class="n">ISO</span><span class="o">-</span><span class="mi">8859</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="n">utf</span><span class="o">-</span><span class="mi">8</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.7</span><span class="p">,</span><span class="o">*</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.3</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10"></a>
+<a id="__codelineno-2-11" name="__codelineno-2-11"></a><span class="n">client</span> <span class="n">disconnected</span>
+</code></pre></div></td></tr></table></div>
+<ul>
+  <li>righe 2–9: intestazioni HTTP standard;
+  </li>
+  <li>riga 10: la riga vuota che le conclude.
+  </li>
+</ul>
+
+<p>Studia attentamente questo esempio. Ti aiuterà a comprendere la programmazione Arduino utilizzata nel laboratorio.</p>
+<p><a id="refheading34558350318798"></a></p>
+<h2 id="66-la-libreria-ajson">6.6. <span style="color: #4f81bd">La libreria aJson</span></h2>
+<p>Nel compito di laboratorio che scriverai, gli Arduino scambiano righe di testo in formato JSON con i loro client. Per impostazione predefinita, l&#x27;IDE di Arduino non include una libreria per la gestione di JSON. Installeremo la libreria <strong>aJson</strong> disponibile all&#x27;indirizzo [<a href="https://github.com/interactive-matter/aJson"><u><span style="color: #0563c1">https://github.com/interactive-matter/aJson</span></u></a>].</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000016E0000006F477E7917.png" width="256" height="78" style="display:inline-block; margin:4px;width:6.78cm;height:2.057cm;" class="odt-zoomable" data-zoom-src="images/100000000000016E0000006F477E7917.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000075000000678E04B25D.png" width="82" height="72" style="display:inline-block; margin:4px;width:2.17cm;height:1.91cm;" class="odt-zoomable" data-zoom-src="images/1000000000000075000000678E04B25D.png" /></td></tr></table>
+
+<ul>
+  <li>In [1], scarica la versione compressa dal repository GitHub;
+  </li>
+  <li>decomprimete la cartella e copiate la cartella [aJson-master] [2] nella cartella [&lt;arduino&gt;/libraries] [3], dove &lt;arduino&gt; è la cartella di installazione dell&#x27;IDE di Arduino;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000008B000001181441084E.png" width="97" height="196" style="display:inline-block; margin:4px;width:2.57cm;height:5.177cm;" class="odt-zoomable" data-zoom-src="images/100000000000008B000001181441084E.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000008F000001118289A2C0.png" width="100" height="191" style="display:inline-block; margin:4px;width:2.649cm;height:5.057cm;" class="odt-zoomable" data-zoom-src="images/100000000000008F000001118289A2C0.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000008A000000BF21167331.png" width="97" height="134" style="display:inline-block; margin:4px;width:2.559cm;height:3.542cm;" class="odt-zoomable" data-zoom-src="images/100000000000008A000000BF21167331.png" /></td></tr></table>
+
+<ul>
+  <li>in [4], rinominare questa cartella in [aJson];
+  </li>
+  <li>in [5], il suo contenuto.
+  </li>
+</ul>
+
+<p>Ora, avvia l&#x27;IDE di Arduino:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002BE000001D7A9E9D87A.png" width="491" height="330" style="display:inline-block; margin:4px;width:13cm;height:8.722cm;" class="odt-zoomable" data-zoom-src="images/10000000000002BE000001D7A9E9D87A.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>Verifica che nella sezione degli esempi siano ora presenti esempi per la libreria <strong>aJson</strong>. Esegui e studia questi esempi.</p>
+<p><a id="refheading472731712028290"></a></p>
+<h2 id="67-il-tablet-android">6.7. <span style="color: #4f81bd">Il tablet Android</span></h2>
+<p>Gli esempi sono stati testati con il Samsung Galaxy Tab 2.</p>
+<p>Per testare gli esempi su un tablet, devi prima installare il driver del tablet sul tuo computer di sviluppo. Il driver per il Samsung Galaxy Tab 2 è disponibile all&#x27;URL [<a href="http://www.samsung.com/fr/support/usefulsoftware/KIES/"><u><span style="color: #0563c1">http://www.samsung.com/fr/support/usefulsoftware/KIES/</span></u></a>]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000290000001A457119558.png" width="435" height="279" style="display:inline-block; margin:4px;width:11.52cm;height:7.377cm;" class="odt-zoomable" data-zoom-src="images/1000000000000290000001A457119558.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p><a id="refheading16265013307711381"></a>Per testare gli esempi, dovrai collegare il tablet a una rete (probabilmente Wi-Fi) e conoscere il suo indirizzo IP su quella rete. Ecco come procedere (Samsung Galaxy Tab 2):</p>
+<ul>
+  <li>Accendi il tablet;
+  </li>
+  <li>Cerca tra le app disponibili sul tablet (in alto a destra) quella chiamata [Impostazioni] con l&#x27;icona di un ingranaggio;
+  </li>
+  <li>nella sezione a sinistra, attiva il Wi-Fi;
+  </li>
+  <li>nella sezione a destra, seleziona una rete Wi-Fi;
+  </li>
+  <li>Una volta connesso alla rete, tocca brevemente la rete selezionata. Verrà visualizzato l&#x27;indirizzo IP del tablet. Annotalo. Ti servirà;
+  </li>
+</ul>
+
+<p>Sempre nell&#x27;app [Impostazioni], </p>
+<ul>
+  <li>seleziona l&#x27;opzione [Opzioni sviluppatore] a sinistra (in fondo alle opzioni);
+  </li>
+  <li>Assicurati che l&#x27;opzione [Debug USB] sulla destra sia selezionata.
+  </li>
+</ul>
+
+<p>Per tornare al menu, tocca l&#x27;icona centrale nella barra di stato in basso, quella che sembra una casa. Sempre nella barra di stato in basso,</p>
+<ul>
+  <li>l&#x27;icona all&#x27;estrema sinistra è il pulsante Indietro: ti riporta alla schermata precedente;
+  </li>
+  <li>l&#x27;icona all&#x27;estrema destra è il gestore delle attività. Puoi visualizzare e gestire tutte le attività attualmente in esecuzione sul tuo tablet;
+  </li>
+</ul>
+
+<p>Collega il tablet al PC utilizzando il cavo USB in dotazione.</p>
+<p>Inserisci la chiavetta Wi-Fi in una delle porte USB del PC, quindi connettiti alla stessa rete Wi-Fi del tablet. Una volta fatto ciò, in una finestra DOS, digita il comando [ipconfig]:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-3-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-3-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-3-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-3-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-3-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-3-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-3-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-3-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-3-10">10</a></span>
+<span class="normal"><a href="#__codelineno-3-11">11</a></span>
+<span class="normal"><a href="#__codelineno-3-12">12</a></span>
+<span class="normal"><a href="#__codelineno-3-13">13</a></span>
+<span class="normal"><a href="#__codelineno-3-14">14</a></span>
+<span class="normal"><a href="#__codelineno-3-15">15</a></span>
+<span class="normal"><a href="#__codelineno-3-16">16</a></span>
+<span class="normal"><a href="#__codelineno-3-17">17</a></span>
+<span class="normal"><a href="#__codelineno-3-18">18</a></span>
+<span class="normal"><a href="#__codelineno-3-19">19</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1"></a>dos&gt;ipconfig
+<a id="__codelineno-3-2" name="__codelineno-3-2"></a>
+<a id="__codelineno-3-3" name="__codelineno-3-3"></a>Configuration IP de Windows
+<a id="__codelineno-3-4" name="__codelineno-3-4"></a>
+<a id="__codelineno-3-5" name="__codelineno-3-5"></a>Carte Ethernet Connexion au réseau local :
+<a id="__codelineno-3-6" name="__codelineno-3-6"></a>
+<a id="__codelineno-3-7" name="__codelineno-3-7"></a>   Suffixe DNS propre à la connexion. . . :
+<a id="__codelineno-3-8" name="__codelineno-3-8"></a>   Adresse IPv6 de liaison locale. . . . .: fe80::698b:455a:925:6b13%4
+<a id="__codelineno-3-9" name="__codelineno-3-9"></a>   Adresse IPv4. . . . . . . . . . . . . .: 192.168.2.1
+<a id="__codelineno-3-10" name="__codelineno-3-10"></a>   Masque de sous-réseau. . . . . . . . . : 255.255.255.0
+<a id="__codelineno-3-11" name="__codelineno-3-11"></a>   Passerelle par défaut. . . . . . . . . :
+<a id="__codelineno-3-12" name="__codelineno-3-12"></a>
+<a id="__codelineno-3-13" name="__codelineno-3-13"></a>Carte réseau sans fil Wi-Fi :
+<a id="__codelineno-3-14" name="__codelineno-3-14"></a>
+<a id="__codelineno-3-15" name="__codelineno-3-15"></a>   Suffixe DNS propre à la connexion. . . :
+<a id="__codelineno-3-16" name="__codelineno-3-16"></a>   Adresse IPv6 de liaison locale. . . . .: fe80::39aa:47f6:7537:f8e1%2
+<a id="__codelineno-3-17" name="__codelineno-3-17"></a>   Adresse IPv4. . . . . . . . . . . . . .: 192.168.1.25
+<a id="__codelineno-3-18" name="__codelineno-3-18"></a>   Masque de sous-réseau. . . . . . . . . : 255.255.255.0
+<a id="__codelineno-3-19" name="__codelineno-3-19"></a>Passerelle par défaut. . . . . . . . . : 192.168.1.1
+</code></pre></div></td></tr></table></div>
+<p>Il tuo PC ha due schede di rete e quindi due indirizzi IP:</p>
+<ul>
+  <li>quello alla riga 9, che è l&#x27;indirizzo del PC sulla rete cablata;
+  </li>
+  <li>quello alla riga 17, che è l&#x27;indirizzo del PC sulla rete Wi-Fi;
+  </li>
+</ul>
+
+<p>Prendi nota di queste due informazioni. Ti serviranno. Ora ti trovi nella seguente configurazione:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000028C000001021B488ACB.png" width="326" height="129" style="display:inline-block; margin:4px;width:8.625cm;height:3.413cm;" class="odt-zoomable" data-zoom-src="images/100000000000028C000001021B488ACB.png" /></td></tr></table>
+
+<p>Il tablet dovrà connettersi al tuo PC. Il tuo PC è normalmente protetto da un firewall che impedisce a qualsiasi dispositivo esterno di stabilire una connessione con esso. Dovrai quindi disattivare il firewall. Fallo utilizzando l&#x27;opzione [Pannello di controllo\Sistema e sicurezza\Windows Firewall]. A volte è necessario disattivare anche il firewall configurato dal tuo software antivirus. Questo dipende dal tuo programma antivirus.</p>
+<p>Ora, sul PC, verifica la connessione di rete con il tablet utilizzando il comando [ping 192.168.1.y], dove [192.168.1.y] è l&#x27;indirizzo IP del tablet. Dovresti vedere qualcosa di simile a questo:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-4-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-4-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-4-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-4-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-4-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-4-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-4-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-4-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-4-10">10</a></span>
+<span class="normal"><a href="#__codelineno-4-11">11</a></span>
+<span class="normal"><a href="#__codelineno-4-12">12</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1"></a>dos&gt;ping 192.168.1.26
+<a id="__codelineno-4-2" name="__codelineno-4-2"></a>
+<a id="__codelineno-4-3" name="__codelineno-4-3"></a>Envoi d&#39;une requête &#39;Ping&#39;  192.168.1.26 avec 32 octets de données :
+<a id="__codelineno-4-4" name="__codelineno-4-4"></a>Réponse de 192.168.1.26 : octets=32 temps=244 ms TTL=64
+<a id="__codelineno-4-5" name="__codelineno-4-5"></a>Réponse de 192.168.1.26 : octets=32 temps=199 ms TTL=64
+<a id="__codelineno-4-6" name="__codelineno-4-6"></a>Réponse de 192.168.1.26 : octets=32 temps=28 ms TTL=64
+<a id="__codelineno-4-7" name="__codelineno-4-7"></a>Réponse de 192.168.1.26 : octets=32 temps=88 ms TTL=64
+<a id="__codelineno-4-8" name="__codelineno-4-8"></a>
+<a id="__codelineno-4-9" name="__codelineno-4-9"></a>Statistiques Ping pour 192.168.1.26:
+<a id="__codelineno-4-10" name="__codelineno-4-10"></a>    Paquets : envoyés = 4, reçus = 4, perdus = 0 (perte 0%),
+<a id="__codelineno-4-11" name="__codelineno-4-11"></a>Durée approximative des boucles en millisecondes :
+<a id="__codelineno-4-12" name="__codelineno-4-12"></a>Minimum = 28ms, Maximum = 244ms, Moyenne = 139ms
+</code></pre></div></td></tr></table></div>
+<p>Le righe 4–7 indicano che l&#x27;indirizzo IP [192.168.1.y] ha risposto al comando [ping].</p>
+<p><a id="refheading104224374082361"></a></p>
+<h2 id="68-installazione-di-un-jdk">6.8. <span style="color: #4f81bd">Installazione di un JDK</span></h2>
+<p><a id="refheading1633352067866943"></a>L&#x27;ultima versione del JDK è disponibile all&#x27;URL [<a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html"><u><span style="color: #0563c1">http://www.oracle.com/technetwork/java/javase/downloads/index.html</span></u></a>] (giugno 2016). D&#x27;ora in poi ci riferiremo alla cartella di installazione del JDK come &lt;jdk-install&gt;.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002430000019EB3E42FAD.png" width="405" height="290" style="display:inline-block; margin:4px;width:10.719cm;height:7.664cm;" class="odt-zoomable" data-zoom-src="images/10000000000002430000019EB3E42FAD.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p><a id="refheading454551405398942"></a></p>
+<h2 id="69-installazione-del-gestore-dellemulatore-genymotion">6.9. <span style="color: #4f81bd">Installazione del gestore dell&#x27;emulatore Genymotion</span></h2>
+<p>L&#x27;azienda [<a href="http://www.genymotion.com/features/"><u><span style="color: #0563c1">Genymotion</span></u></a>] offre un emulatore Android ad alte prestazioni. È disponibile all&#x27;indirizzo [<a href="https://cloud.genymotion.com/page/launchpad/download/"><u><span style="color: #0563c1">https://cloud.genymotion.com/page/launchpad/download/</span></u></a>] (giugno 2016).</p>
+<p>Per ottenere una versione per uso personale è necessario registrarsi. Scaricare il prodotto [Genymotion] con la macchina virtuale VirtualBox:</p>
+<p><img src="images/10000000000001BF0000013FB3663995.png" width="313" height="223" style="width:8.28cm;height:5.909cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001BF0000013FB3663995.png" /></p>
+<p>D&#x27;ora in poi ci riferiremo alla cartella di installazione di [Genymotion] come &lt;genymotion-install&gt;. Avviare [Genymotion]. Quindi scaricare un&#x27;immagine per un tablet:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001B500000104CE528C5B.png" width="306" height="182" style="display:inline-block; margin:4px;width:8.089cm;height:4.814cm;" class="odt-zoomable" data-zoom-src="images/10000000000001B500000104CE528C5B.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>in [1], aggiungere il terminale virtuale descritto in [2];
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003240000011B5A0A8377.png" width="563" height="198" style="display:inline-block; margin:4px;width:14.891cm;height:5.241cm;" class="odt-zoomable" data-zoom-src="images/10000000000003240000011B5A0A8377.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>in [3], configurare il terminale;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000017200000260E2C18E87.png" width="259" height="425" style="display:inline-block; margin:4px;width:6.849cm;height:11.255cm;" class="odt-zoomable" data-zoom-src="images/100000000000017200000260E2C18E87.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001700000011402912093.png" width="257" height="193" style="display:inline-block; margin:4px;width:6.81cm;height:5.108cm;" class="odt-zoomable" data-zoom-src="images/10000000000001700000011402912093.png" /></td></tr></table>
+
+<ul>
+  <li>in [4-5], personalizza il terminale in base al tuo ambiente;
+  </li>
+  <li>in [6], avvia il terminale virtuale;
+  </li>
+</ul>
+
+<p>Se tutto va bene, vedrai la finestra dell&#x27;emulatore Android:</p>
+<p><img src="images/10000000000007800000043847A1FBD5.png" width="670" height="377" style="width:17.729cm;height:9.973cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007800000043847A1FBD5.png" /></p>
+<p>A volte, l&#x27;emulatore Android non si avvia. Su un computer Windows, puoi verificare i seguenti due punti:</p>
+<ul>
+  <li>Verifica che la macchina virtuale [Hyper-V] non sia installata. Se necessario, disinstallala [1-2];
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000266000000A6E961AB2A.png" width="369" height="100" style="display:inline-block; margin:4px;width:9.751cm;height:2.635cm;" class="odt-zoomable" data-zoom-src="images/1000000000000266000000A6E961AB2A.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000019D00000150D0B5463A.png" width="248" height="201" style="display:inline-block; margin:4px;width:6.549cm;height:5.329cm;" class="odt-zoomable" data-zoom-src="images/100000000000019D00000150D0B5463A.png" /></td></tr></table>
+
+<ul>
+  <li>quindi nella procedura guidata di configurazione [Centro connessioni di rete e condivisione] [1]:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000232000000D4E7071ADE.png" width="393" height="148" style="display:inline-block; margin:4px;width:10.41cm;height:3.926cm;" class="odt-zoomable" data-zoom-src="images/1000000000000232000000D4E7071ADE.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000024A0000019E95E46960.png" width="351" height="248" style="display:inline-block; margin:4px;width:9.299cm;height:6.57cm;" class="odt-zoomable" data-zoom-src="images/100000000000024A0000019E95E46960.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001550000015D64D8AC7B.png" width="223" height="228" style="display:inline-block; margin:4px;width:5.89cm;height:6.027cm;" class="odt-zoomable" data-zoom-src="images/10000000000001550000015D64D8AC7B.png" /></td></tr></table>
+
+<ul>
+  <li>in [3], selezionare le schede di rete associate alla macchina virtuale VirtualBox;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001890000008CBD16090A.png" width="275" height="98" style="display:inline-block; margin:4px;width:7.28cm;height:2.593cm;" class="odt-zoomable" data-zoom-src="images/10000000000001890000008CBD16090A.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>verificare che in [6] sia selezionato il driver per VirtualBox. Ripetere questo passaggio per tutte le schede di rete associate alla macchina virtuale VirtualBox;
+  </li>
+</ul>
+<p><a id="refheading463261712028290"></a></p>
+<h2 id="610-installazione-di-maven">6.10. <span style="color: #4f81bd">Installazione di Maven</span></h2>
+<p>Maven è uno strumento per la gestione delle dipendenze in un progetto Java e non solo. È disponibile all&#x27;URL [<a href="http://maven.apache.org/download.cgi"><u><span style="color: #0563c1">http://maven.apache.org/download.cgi</span></u></a>].</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001FD000000CC03B4BFB5.png" width="356" height="143" style="display:inline-block; margin:4px;width:9.419cm;height:3.775cm;" class="odt-zoomable" data-zoom-src="images/10000000000001FD000000CC03B4BFB5.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>Scarica e decomprimi l&#x27;archivio. Ci riferiremo alla cartella di installazione di Maven come &lt;maven-install&gt;.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001130000009C5AD23345.png" width="192" height="109" style="display:inline-block; margin:4px;width:5.091cm;height:2.887cm;" class="odt-zoomable" data-zoom-src="images/10000000000001130000009C5AD23345.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>In [1], il file [conf/settings.xml] configura Maven;
+  </li>
+</ul>
+
+<p>Contiene le seguenti righe:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- localRepository</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   | The path to the local repository maven will use to store artifacts.</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   |</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   | Default: ${user.home}/.m2/repository</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  &lt;localRepository&gt;/path/to/local/repo&lt;/localRepository&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">--&gt;</span></span>
+</code></pre></div>
+
+<p>Il valore predefinito alla riga 4, se — come nel mio caso — il percorso {user.home} contiene uno spazio (ad esempio, [C:\Users\Serge Tahé]), potrebbe causare problemi con alcuni software. In tal caso, dovresti scrivere qualcosa del tipo:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- localRepository</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   | The path to the local repository maven will use to store artifacts.</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   |</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   | Default: ${user.home}/.m2/repository</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  &lt;localRepository&gt;/path/to/local/repo&lt;/localRepository&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">localRepository</span><span style="color:#008080">&gt;</span><span style="color:#ff0000">D:\Programs\devjava\maven\.m2\repository</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">localRepository</span><span style="color:#008080">&gt;</span></span></span>
+</code></pre></div>
+
+<p>e alla riga 7, eviteremo un percorso che contenga spazi.</p>
+<p><a id="refheading2088641855421712"></a></p>
+<h2 id="611-installazione-dellide-android-studio">6.11. <span style="color: #4f81bd">Installazione dell&#x27;IDE Android Studio</span></h2>
+<p>L&#x27;IDE Android Studio Community Edition è disponibile all&#x27;indirizzo [<a href="https://developer.android.com/studio/index.html"><u><span style="color: #0563c1">https://developer.android.com/studio/index.html</span></u></a>] (giugno 2016):</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001DF000001975C35AD5C.png" width="335" height="285" style="display:inline-block; margin:4px;width:8.871cm;height:7.539cm;" class="odt-zoomable" data-zoom-src="images/10000000000001DF000001975C35AD5C.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>Installa l&#x27;IDE e poi avvialo. Segui i passaggi [1-8] per installare i componenti di SDK Manager utilizzati dagli esempi che seguono. Se decidi di installare componenti più recenti, probabilmente riceverai avvisi da Android Studio che indicano che la configurazione dell&#x27;esempio fa riferimento a componenti SDK che non esistono nel tuo ambiente. Puoi quindi seguire i suggerimenti forniti dall&#x27;IDE.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002C60000020165457C1D.png" width="497" height="359" style="display:inline-block; margin:4px;width:13.15cm;height:9.5cm;" class="odt-zoomable" data-zoom-src="images/10000000000002C60000020165457C1D.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002CC0000011F747B0639.png" width="501" height="201" style="display:inline-block; margin:4px;width:13.259cm;height:5.315cm;" class="odt-zoomable" data-zoom-src="images/10000000000002CC0000011F747B0639.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003F40000025CE14B0802.png" width="607" height="362" style="display:inline-block; margin:4px;width:16.06cm;height:9.585cm;" class="odt-zoomable" data-zoom-src="images/10000000000003F40000025CE14B0802.png" /></td></tr></table>
+
+<ul>
+  <li>In [9], visualizza i dettagli del pacchetto:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001A9000001A36EDCB210.png" width="297" height="293" style="display:inline-block; margin:4px;width:7.87cm;height:7.759cm;" class="odt-zoomable" data-zoom-src="images/10000000000001A9000001A36EDCB210.png" /></td></tr></table>
+
+<ul>
+  <li>Nel punto [11] sopra, gli esempi utilizzavano SDK Build-Tools 23.0.3;
+  </li>
+  <li>nei [9-12] riportati di seguito, specificare la cartella in cui è stato installato il gestore dell&#x27;emulatore [Genymotion];
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001050000009F11F171D5.png" width="183" height="111" style="display:inline-block; margin:4px;width:4.83cm;height:2.942cm;" class="odt-zoomable" data-zoom-src="images/10000000000001050000009F11F171D5.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002200000012850203354.png" width="381" height="207" style="display:inline-block; margin:4px;width:10.07cm;height:5.479cm;" class="odt-zoomable" data-zoom-src="images/10000000000002200000012850203354.png" /></td></tr></table>
+
+<ul>
+  <li>Nei punti [13-18], configurare il tipo di progetto predefinito;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000013B00000111F6B46B8A.png" width="220" height="191" style="display:inline-block; margin:4px;width:5.83cm;height:5.054cm;" class="odt-zoomable" data-zoom-src="images/100000000000013B00000111F6B46B8A.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001E000000107F78F9517.png" width="336" height="184" style="display:inline-block; margin:4px;width:8.89cm;height:4.872cm;" class="odt-zoomable" data-zoom-src="images/10000000000001E000000107F78F9517.png" /></td></tr></table>
+
+<ul>
+  <li>in [17], il valore predefinito è solitamente corretto;
+  </li>
+  <li>in [18], assicurarsi di disporre di JDK 1.8;
+  </li>
+</ul>
+
+<p>Di seguito, nei punti [19-26], disattiva il controllo ortografico, che è impostato di default sull&#x27;inglese;</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000BA00000089507D0BAE.png" width="130" height="96" style="display:inline-block; margin:4px;width:3.44cm;height:2.535cm;" class="odt-zoomable" data-zoom-src="images/10000000000000BA00000089507D0BAE.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001CB000000AB20F1052A.png" width="321" height="120" style="display:inline-block; margin:4px;width:8.5cm;height:3.166cm;" class="odt-zoomable" data-zoom-src="images/10000000000001CB000000AB20F1052A.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000286000001B2EE916F3D.png" width="452" height="304" style="display:inline-block; margin:4px;width:11.959cm;height:8.035cm;" class="odt-zoomable" data-zoom-src="images/1000000000000286000001B2EE916F3D.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>di seguito, in [27-28], scegli il tipo di scorciatoie da tastiera che preferisci. Puoi mantenere le impostazioni predefinite di IntelliJ oppure scegliere quelle di un altro IDE a cui sei più abituato;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001DE000001086F08019D.png" width="334" height="185" style="display:inline-block; margin:4px;width:8.849cm;height:4.888cm;" class="odt-zoomable" data-zoom-src="images/10000000000001DE000001086F08019D.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>Di seguito, in [29-30], abilita i numeri di riga nel codice;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000328000001D464C39428.png" width="565" height="327" style="display:inline-block; margin:4px;width:14.96cm;height:8.664cm;" class="odt-zoomable" data-zoom-src="images/1000000000000328000001D464C39428.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>di seguito, nei campi [31-34], specifica come desideri gestire il primo progetto all&#x27;avvio dell&#x27;IDE e i progetti successivi;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000023E00000133000D1C1A.png" width="402" height="215" style="display:inline-block; margin:4px;width:10.629cm;height:5.685cm;" class="odt-zoomable" data-zoom-src="images/100000000000023E00000133000D1C1A.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>Con Android 2.1 (maggio 2016), la funzione [Instant Run] a volte causa problemi. In questo documento l&#x27;abbiamo disabilitata:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000AD000000D15DA6F047.png" width="121" height="146" style="display:inline-block; margin:4px;width:3.2cm;height:3.866cm;" class="odt-zoomable" data-zoom-src="images/10000000000000AD000000D15DA6F047.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000027500000159C10481FB.png" width="431" height="237" style="display:inline-block; margin:4px;width:11.416cm;height:6.262cm;" class="odt-zoomable" data-zoom-src="images/100000000000027500000159C10481FB.png" /></td></tr></table>
+
+<ul>
+  <li>in [3-4], tutto è stato disabilitato;
+  </li>
+</ul>
+<p><a id="refheading90386104415204"></a></p>
+<h2 id="612-utilizzo-degli-esempi">6.12. <span style="color: #4f81bd">Utilizzo degli esempi</span></h2>
+<p>I progetti Android Studio relativi agli esempi sono disponibili QUI|. Scaricateli.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000CB000000D922536AB3.png" width="143" height="153" style="display:inline-block; margin:4px;width:3.78cm;height:4.041cm;" class="odt-zoomable" data-zoom-src="images/10000000000000CB000000D922536AB3.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>Gli esempi sono stati realizzati utilizzando i componenti definiti in precedenza:</p>
+<ul>
+  <li>JDK 1.8;
+  </li>
+  <li>Android SDK Platform 23 per il runtime;
+  </li>
+</ul>
+
+<p>I seguenti strumenti SDK:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000245000000ECB2E0B2B3.png" width="407" height="165" style="display:inline-block; margin:4px;width:10.76cm;height:4.371cm;" class="odt-zoomable" data-zoom-src="images/1000000000000245000000ECB2E0B2B3.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>Se il tuo ambiente non corrisponde a quello descritto sopra, dovrai modificare la configurazione del progetto. Questa operazione può risultare piuttosto noiosa. Inizialmente, è probabilmente più semplice configurare un ambiente di lavoro simile a quello descritto sopra.</p>
+<p>Avvia Android Studio e poi apri il progetto [example-07], ad esempio:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001380000010D153E4CA0.png" width="218" height="188" style="display:inline-block; margin:4px;width:5.78cm;height:4.983cm;" class="odt-zoomable" data-zoom-src="images/10000000000001380000010D153E4CA0.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000012A000000F419EBE79C.png" width="209" height="171" style="display:inline-block; margin:4px;width:5.519cm;height:4.519cm;" class="odt-zoomable" data-zoom-src="images/100000000000012A000000F419EBE79C.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000011D00000119FF833463.png" width="200" height="197" style="display:inline-block; margin:4px;width:5.279cm;height:5.205cm;" class="odt-zoomable" data-zoom-src="images/100000000000011D00000119FF833463.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>In [1-3], aprire il progetto [Example-07];
+  </li>
+  <li>In [4], controllare il file [local.properties];
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000024E000000ECC40257B1.png" width="413" height="165" style="display:inline-block; margin:4px;width:10.931cm;height:4.373cm;" class="odt-zoomable" data-zoom-src="images/100000000000024E000000ECC40257B1.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000A6000000CCCC109706.png" width="116" height="143" style="display:inline-block; margin:4px;width:3.069cm;height:3.771cm;" class="odt-zoomable" data-zoom-src="images/10000000000000A6000000CCCC109706.png" /></td></tr></table>
+
+<ul>
+  <li>alla riga 11 sopra, inserisci il percorso di Android SDK Manager &lt;sdk-manager-install&gt;. Puoi trovarlo seguendo i passaggi [1-4]:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002A70000011482D83565.png" width="475" height="193" style="display:inline-block; margin:4px;width:12.569cm;height:5.108cm;" class="odt-zoomable" data-zoom-src="images/10000000000002A70000011482D83565.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>Tutti gli esempi in questo documento sono progetti Gradle configurati tramite un file [build.gradle] [1-2]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000014F00000125830029DB.png" width="234" height="205" style="display:inline-block; margin:4px;width:6.2cm;height:5.422cm;" class="odt-zoomable" data-zoom-src="images/100000000000014F00000125830029DB.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>Il file [build.gradle] per l&#x27;Esempio 07 è il seguente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content">buildscript {</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  repositories {</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    mavenCentral()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    mavenLocal()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  dependencies {</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="font-style:italic;color:#808080">// replace with the current version of the Android plugin</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#808080">    </span>classpath <span style="color:#008000">&#x27;com.android.tools.build:gradle:2.1.0&#x27;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">// Since Android&#x27;s Gradle plugin 0.11, you have to use android-apt &gt;= 1.3</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#808080">    </span>classpath <span style="color:#008000">&#x27;com.neenbedankt.gradle.plugins:android-apt:1.8&#x27;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">  </span>}</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">apply <span style="color:#008000">plugin</span>: <span style="color:#008000">&#x27;com.android.application&#x27;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">apply <span style="color:#008000">plugin</span>: <span style="color:#008000">&#x27;android-apt&#x27;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000043">def </span>AAVersion = <span style="color:#008000">&#x27;4.0.0&#x27;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">dependencies {</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  apt <span style="color:#008000">&quot;org.androidannotations:androidannotations:</span>$AAVersion<span style="color:#008000">&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">  </span>compile <span style="color:#008000">&quot;org.androidannotations:androidannotations-api:</span>$AAVersion<span style="color:#008000">&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">  </span>compile <span style="color:#008000">&#x27;com.android.support:appcompat-v7:23.4.0&#x27;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">  </span>compile <span style="color:#008000">&#x27;com.android.support:design:23.4.0&#x27;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">  </span>compile fileTree(<span style="color:#008000">dir</span>: <span style="color:#008000">&#x27;libs&#x27;</span>, <span style="color:#008000">include</span>: [<span style="color:#008000">&#x27;*.jar&#x27;</span>])</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">repositories {</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  jcenter()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">apt {</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  arguments {</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    androidManifestFile <span style="color:#808000">variant</span>.outputs[<span style="color:#0000ff">0</span>].processResources.manifestFile</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    resourcePackageName android.defaultConfig.applicationId</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">android {</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  compileSdkVersion <span style="color:#0000ff">23</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">  </span>buildToolsVersion <span style="color:#008000">&quot;23.0.3&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">  </span>defaultConfig {</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    applicationId <span style="color:#008000">&quot;android.exemples&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">    </span>minSdkVersion <span style="color:#0000ff">15</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    </span>targetSdkVersion <span style="color:#0000ff">23</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    </span>versionCode <span style="color:#0000ff">1</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">    </span>versionName <span style="color:#008000">&quot;1.0&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">  </span>}</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  buildTypes {</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    release {</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      minifyEnabled <span style="color:#000043">false</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000043">      </span>proguardFiles getDefaultProguardFile(<span style="color:#008000">&#x27;proguard-android.txt&#x27;</span>), <span style="color:#008000">&#x27;proguard-rules.pro&#x27;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">    </span>}</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  compileOptions {</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    sourceCompatibility JavaVersion.<span style="font-style:italic;color:#660e7a">VERSION_1_7</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#660e7a">    </span>targetCompatibility JavaVersion.<span style="font-style:italic;color:#660e7a">VERSION_1_7</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#660e7a">  </span>}</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
+</code></pre></div>
+
+<p>A seconda dell&#x27;ambiente Android (SDK e strumenti) che hai configurato, potrebbe essere necessario modificare le versioni nelle righe 8, 21, 22, 38 e 39. Android Studio ti aiuta fornendo dei suggerimenti. L&#x27;approccio più semplice è seguire questi suggerimenti.</p>
+<p>È possibile accedere agli elementi del file [build.gradle] in un altro modo:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000121000000792FB49FF3.png" width="202" height="85" style="display:inline-block; margin:4px;width:5.35cm;height:2.24cm;" class="odt-zoomable" data-zoom-src="images/1000000000000121000000792FB49FF3.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000243000001726A68236F.png" width="405" height="259" style="display:inline-block; margin:4px;width:10.719cm;height:6.849cm;" class="odt-zoomable" data-zoom-src="images/1000000000000243000001726A68236F.png" /></td></tr></table>
+
+<ul>
+  <li>le varie schede in [3] riflettono i diversi valori presenti nel file [build.gradle]. È quindi possibile configurarlo in questo modo, evitando così problemi di sintassi nel file [build.gradle];
+  </li>
+</ul>
+
+<p>Un altro punto da verificare è il JDK utilizzato dall&#x27;IDE [5]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002090000010D9E14BD90.png" width="365" height="188" style="display:inline-block; margin:4px;width:9.65cm;height:4.981cm;" class="odt-zoomable" data-zoom-src="images/10000000000002090000010D9E14BD90.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>In [6], controllare il JDK.</p>
+<p>Tutti gli esempi sono progetti Gradle con dipendenze che devono essere scaricate. Per farlo, procedere come segue:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002510000019D67133862.png" width="415" height="289" style="display:inline-block; margin:4px;width:10.98cm;height:7.646cm;" class="odt-zoomable" data-zoom-src="images/10000000000002510000019D67133862.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000013C0000009DC85FE3D4.png" width="221" height="110" style="display:inline-block; margin:4px;width:5.851cm;height:2.907cm;" class="odt-zoomable" data-zoom-src="images/100000000000013C0000009DC85FE3D4.png" /><img src="images/10000000000000D40000008CC0EF1C54.png" width="149" height="98" style="display:inline-block; margin:4px;width:3.93cm;height:2.595cm;" class="odt-zoomable" data-zoom-src="images/10000000000000D40000008CC0EF1C54.png" /></td></tr></table>
+
+<ul>
+  <li>In [5], compila il progetto;
+  </li>
+</ul>
+
+<p>Una volta che il progetto non presenta più errori, è necessario creare una configurazione di esecuzione [1-8]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000B9000000ACF4E99A72.png" width="130" height="121" style="display:inline-block; margin:4px;width:3.431cm;height:3.191cm;" class="odt-zoomable" data-zoom-src="images/10000000000000B9000000ACF4E99A72.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002A2000001AC48716E99.png" width="472" height="300" style="display:inline-block; margin:4px;width:12.48cm;height:7.925cm;" class="odt-zoomable" data-zoom-src="images/10000000000002A2000001AC48716E99.png" /></td></tr></table>
+
+<ul>
+  <li>In [8], è possibile specificare che si desidera utilizzare sempre lo stesso terminale per l&#x27;esecuzione. Generalmente, questa opzione è selezionata per evitare di dover specificare il terminale da utilizzare per ogni nuova esecuzione. In questo caso, la lasciamo deselezionata perché testeremo diversi dispositivi Android;
+  </li>
+  <li>Una volta creata la configurazione di esecuzione, avviare l&#x27;Android Emulator Manager [1-3];
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000F800000087D77359A5.png" width="173" height="94" style="display:inline-block; margin:4px;width:4.59cm;height:2.499cm;" class="odt-zoomable" data-zoom-src="images/10000000000000F800000087D77359A5.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002200000015677631F39.png" width="381" height="239" style="display:inline-block; margin:4px;width:10.07cm;height:6.331cm;" class="odt-zoomable" data-zoom-src="images/10000000000002200000015677631F39.png" /></td></tr></table>
+
+<ul>
+  <li>se l&#x27;emulatore Android non si avvia, controllare i punti menzionati nella sezione<a href="#refheading2088641855421712"><u><span style="color: #0563c1"> 6.11</span></u></a>;
+  </li>
+</ul>
+
+<p>Per avviare l&#x27;applicazione sull&#x27;emulatore, procedere come segue [1-4]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000DE00000085CD268A40.png" width="155" height="93" style="display:inline-block; margin:4px;width:4.11cm;height:2.462cm;" class="odt-zoomable" data-zoom-src="images/10000000000000DE00000085CD268A40.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002720000013DA8E59170.png" width="438" height="222" style="display:inline-block; margin:4px;width:11.591cm;height:5.87cm;" class="odt-zoomable" data-zoom-src="images/10000000000002720000013DA8E59170.png" /></td></tr></table>
+
+<ul>
+  <li>al punto [2], dovresti vedere l&#x27;emulatore che hai avviato in precedenza;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003870000021404DA97A0.png" width="542" height="319" style="display:inline-block; margin:4px;width:14.33cm;height:8.442cm;" class="odt-zoomable" data-zoom-src="images/10000000000003870000021404DA97A0.png" /></td></tr></table>
+
+<ul>
+  <li>in [5], la schermata visualizzata dall&#x27;emulatore;
+  </li>
+</ul>
+
+<p>Ora collega un tablet Android a una porta USB del PC ed esegui l&#x27;applicazione su di esso:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002720000013D5BE4320E.png" width="438" height="222" style="display:inline-block; margin:4px;width:11.591cm;height:5.87cm;" class="odt-zoomable" data-zoom-src="images/10000000000002720000013D5BE4320E.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>In [6], selezionare il tablet Android e testare l&#x27;applicazione.
+  </li>
+</ul>
+
+<p>In [7] sono disponibili terminali virtuali predefiniti. Impareremo come aggiungerli e rimuoverli.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000BD000000777964780B.png" width="132" height="83" style="display:inline-block; margin:4px;width:3.5cm;height:2.205cm;" class="odt-zoomable" data-zoom-src="images/10000000000000BD000000777964780B.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003ED000001A3061C34B0.png" width="603" height="251" style="display:inline-block; margin:4px;width:15.951cm;height:6.65cm;" class="odt-zoomable" data-zoom-src="images/10000000000003ED000001A3061C34B0.png" /></td></tr></table>
+
+<p>Nello screenshot qui sopra, tutti i dispositivi elencati utilizzano l&#x27;API 22. Li stiamo rimuovendo tutti perché vogliamo utilizzare l&#x27;API 23. Seguiamo la procedura [2-3] per rimuovere i dispositivi.</p>
+<p><img src="images/1000000000000378000002CF7B354E3C.png" width="533" height="431" style="width:14.09cm;height:11.409cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000378000002CF7B354E3C.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002AE00000195848D4D13.png" width="480" height="283" style="display:inline-block; margin:4px;width:12.7cm;height:7.498cm;" class="odt-zoomable" data-zoom-src="images/10000000000002AE00000195848D4D13.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>In [4-5], aggiungiamo un tablet;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000028F000000E4D326DD8F.png" width="458" height="160" style="display:inline-block; margin:4px;width:12.13cm;height:4.223cm;" class="odt-zoomable" data-zoom-src="images/100000000000028F000000E4D326DD8F.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>in [6], selezioniamo un&#x27;API. Sopra, selezioniamo l&#x27;API 23 per Windows a 64 bit;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002B1000002060D050D98.png" width="482" height="363" style="display:inline-block; margin:4px;width:12.76cm;height:9.594cm;" class="odt-zoomable" data-zoom-src="images/10000000000002B1000002060D050D98.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>In [7] viene visualizzato il riepilogo della configurazione;
+  </li>
+  <li>In [8] è possibile eseguire una configurazione più avanzata del terminale virtuale;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000375000000D2EB2AAEFE.png" width="619" height="147" style="display:inline-block; margin:4px;width:16.39cm;height:3.889cm;" class="odt-zoomable" data-zoom-src="images/1000000000000375000000D2EB2AAEFE.png" /></td></tr></table>
+
+<p>Una volta completata la procedura guidata, il terminale creato appare in [9].</p>
+<p>Una volta fatto ciò, se riesegui [Esempio-07], vedrai ora la seguente finestra:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002720000013D4D2C805D.png" width="438" height="222" style="display:inline-block; margin:4px;width:11.591cm;height:5.87cm;" class="odt-zoomable" data-zoom-src="images/10000000000002720000013D4D2C805D.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>in [1] appare il nuovo terminale virtuale;
+  </li>
+  <li>in [2], è possibile crearne di nuovi;
+  </li>
+</ul>
+
+<p>Prova a individuare il terminale virtuale più adatto al tuo sistema. In questo documento, gli esempi sono stati testati principalmente con l&#x27;emulatore Genymotion.</p>
+<p>Indipendentemente dal terminale virtuale scelto, i log vengono visualizzati nella finestra denominata [Logcat] [1-2]:</p>
+<p><img src="images/1000000000000196000001527803F3E2.png" width="284" height="237" style="width:7.519cm;height:6.26cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000196000001527803F3E2.png" /></p>
+<p>Controlla regolarmente questi log. È qui che verranno segnalate le eccezioni che hanno causato il crash del tuo programma.</p>
+<p>Puoi anche eseguire il debug del tuo programma utilizzando strumenti di debug standard:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000E600000075FE31EBB3.png" width="161" height="82" style="display:inline-block; margin:4px;width:4.26cm;height:2.168cm;" class="odt-zoomable" data-zoom-src="images/10000000000000E600000075FE31EBB3.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001B3000000A80F8B7C6D.png" width="304" height="118" style="display:inline-block; margin:4px;width:8.05cm;height:3.11cm;" class="odt-zoomable" data-zoom-src="images/10000000000001B3000000A80F8B7C6D.png" /></td></tr></table>
+
+<ul>
+  <li>in [2], impostare un punto di interruzione cliccando una volta sulla colonna a sinistra della riga desiderata. Cliccando di nuovo si rimuove il punto di interruzione;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001E4000000F1664D6354.png" width="339" height="169" style="display:inline-block; margin:4px;width:8.961cm;height:4.463cm;" class="odt-zoomable" data-zoom-src="images/10000000000001E4000000F1664D6354.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>in [3], al punto di interruzione, premere:
+  </li>
+  <li>[F6] per eseguire la riga senza entrare nei metodi se la riga contiene chiamate a metodi,
+  </li>
+  <li>[F5] per eseguire la riga entrando nei metodi se la riga contiene chiamate a metodi,
+  </li>
+  <li>[F8] per passare al punto di interruzione successivo;
+  </li>
+  <li>[Ctrl-F2] per interrompere il debug;
+  </li>
+</ul>
+<p><a id="refheading2334521890746156"></a></p>
+<h2 id="613-installazione-del-plugin-chrome-advanced-rest-client">6.13. <span style="color: #4f81bd">Installazione del plugin Chrome [Advanced Rest Client]</span></h2>
+<p>In questo documento utilizziamo il browser <strong>Chrome</strong> di Google (<a href="http://www.google.fr/intl/fr/chrome/browser/"><u><span style="color: #0563c1">http://www.google.fr/intl/fr/chrome/browser/</span></u></a>). Aggiungeremo l&#x27;estensione [<a id="advanced-rest-client"></a> Advanced Rest Client]. Ecco come procedere:</p>
+<ul>
+  <li>Accedere al [Google Web Store] (<a href="https://chrome.google.com/webstore"><u><span style="color: #0563c1">https://chrome.google.com/webstore</span></u></a>) utilizzando il browser Chrome;
+  </li>
+  <li>cerca l&#x27;app [Advanced Rest Client]:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001B0000000D21DA44C58.png" width="302" height="147" style="display:inline-block; margin:4px;width:7.999cm;height:3.888cm;" class="odt-zoomable" data-zoom-src="images/10000000000001B0000000D21DA44C58.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>L&#x27;app è quindi disponibile per il download:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003BB000000AE1112526C.png" width="661" height="120" style="display:inline-block; margin:4px;width:17.48cm;height:3.186cm;" class="odt-zoomable" data-zoom-src="images/10000000000003BB000000AE1112526C.png" /></td></tr></table>
+
+<ul>
+  <li>per scaricarla, dovrai creare un account Google. Il [Google Web Store] ti chiederà quindi una conferma [1]:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001880000010483433BD4.png" width="274" height="182" style="display:inline-block; margin:4px;width:7.26cm;height:4.815cm;" class="odt-zoomable" data-zoom-src="images/10000000000001880000010483433BD4.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000021F000001B6AC8B88FF.png" width="334" height="269" style="display:inline-block; margin:4px;width:8.839cm;height:7.13cm;" class="odt-zoomable" data-zoom-src="images/100000000000021F000001B6AC8B88FF.png" /></td></tr></table>
+
+<ul>
+  <li>in [2], l&#x27;estensione aggiunta è disponibile nell&#x27;opzione [Applicazioni] [3]. Questa opzione appare su ogni nuova scheda che crei (CTRL-T) nel browser.
+  </li>
+</ul>
+<p><a id="json"></a>
+<a id="refheading191922103626402"></a></p>
+<h2 id="614-gestione-di-oggetti-json-in-java">6.14. <span style="color: #4f81bd">Gestione di oggetti JSON in Java</span></h2>
+<p>In modo trasparente per lo sviluppatore, il framework [Spring MVC] utilizza la libreria JSON [Jackson]. Per illustrare cos&#x27;è il JSON (JavaScript Object Notation), presentiamo qui un programma che serializza gli oggetti in JSON ed esegue l&#x27;operazione inversa deserializzando le stringhe JSON generate per ricreare gli oggetti originali.</p>
+<p>La libreria &#x27;Jackson&#x27; consente di costruire:</p>
+<ul>
+  <li>la stringa JSON di un oggetto: <i>new ObjectMapper().writeValueAsString(object)</i>;
+  </li>
+  <li>un oggetto da una stringa JSON: <i>new ObjectMapper().readValue(jsonString, Object.class)</i>.
+  </li>
+</ul>
+
+<p>Entrambi i metodi possono generare un&#x27;eccezione <em>IOException</em>. Ecco un esempio.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000D5000000EFB3DEB6F9.png" width="149" height="167" style="display:inline-block; margin:4px;width:3.941cm;height:4.422cm;" class="odt-zoomable" data-zoom-src="images/10000000000000D5000000EFB3DEB6F9.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<p>Il progetto sopra riportato è un progetto Maven con il seguente file [pom.xml];</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;?</span><span style="color:#3f7f7f">xml</span> <span style="color:#7f007f">version</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;1.0&quot;</span> <span style="color:#7f007f">encoding</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;UTF-8&quot;</span><span style="color:#008080">?&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">project</span> <span style="color:#7f007f">xmlns</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;http://maven.apache.org/POM/4.0.0&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#7f007f">xmlns:xsi</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;http://www.w3.org/2001/XMLSchema-instance&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#7f007f">xsi:schemaLocation</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd&quot;</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">modelVersion</span><span style="color:#008080">&gt;</span><span style="color:#000000">4.0.0</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">modelVersion</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span><span style="color:#000000">istia.st.pam</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span><span style="color:#000000">json</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span><span style="color:#000000">1.0-SNAPSHOT</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span><span style="color:#000000">com.fasterxml.jackson.core</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span><span style="color:#000000">jackson-databind</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span><span style="color:#000000">2.3.3</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">project</span><span style="color:#008080">&gt;</span></span></span>
+</code></pre></div>
+
+<ul>
+  <li>righe 12–16: la dipendenza che include la libreria &#x27;Jackson&#x27;;
+  </li>
+</ul>
+
+<p>La classe [Person] è la seguente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> istia.st.json;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Personne {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// data</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> String nom;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> String prenom;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> age;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// manufacturers</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Personne() {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Personne(String nom, String prénom, </span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> âge) {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">this</span><span style="color:#000000">.nom = nom;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">this</span><span style="color:#000000">.prenom = prénom;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">this</span><span style="color:#000000">.age = âge;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// signature</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String toString() {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> String.format(</span><span style="color:#2a00ff">&quot;Personne[%s, %s, %d]&quot;</span><span style="color:#000000">, nom, prenom, age);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// getters and setters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
+</code></pre></div>
+
+<p>La classe [Main] è la seguente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> istia.st.json;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> com.fasterxml.jackson.databind.ObjectMapper;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.io.IOException;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.util.HashMap;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.util.Map;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Main {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// the serialization / deserialization tool</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">static</span><span style="color:#000000"> ObjectMapper mapper = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> ObjectMapper();</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">static</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> main(String[] args) </span><span style="font-weight:bold;color:#7f0055">throws</span><span style="color:#000000"> IOException {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// creation of a person</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Personne paul = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Personne(</span><span style="color:#2a00ff">&quot;Denis&quot;</span><span style="color:#000000">, </span><span style="color:#2a00ff">&quot;Paul&quot;</span><span style="color:#000000">, 40);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// json display</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    String json = mapper.writeValueAsString(paul);</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;Json=&quot;</span><span style="color:#000000"> + json);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// person instantiation from Json</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Personne p = mapper.readValue(json, Personne.</span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// person display</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;Personne=&quot;</span><span style="color:#000000"> + p);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// a picture</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Personne virginie = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Personne(</span><span style="color:#2a00ff">&quot;Radot&quot;</span><span style="color:#000000">, </span><span style="color:#2a00ff">&quot;Virginie&quot;</span><span style="color:#000000">, 20);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Personne[] personnes = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Personne[]{paul, virginie};</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// json display</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    json = mapper.writeValueAsString(personnes);</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;Json personnes=&quot;</span><span style="color:#000000"> + json);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// dictionary</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Map&lt;String, Personne&gt; hpersonnes = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> HashMap&lt;String, Personne&gt;();</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    hpersonnes.put(</span><span style="color:#2a00ff">&quot;1&quot;</span><span style="color:#000000">, paul);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    hpersonnes.put(</span><span style="color:#2a00ff">&quot;2&quot;</span><span style="color:#000000">, virginie);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// json display</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    json = mapper.writeValueAsString(hpersonnes);</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;Json hpersonnes=&quot;</span><span style="color:#000000"> + json);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
+</code></pre></div>
+
+<p>L&#x27;esecuzione di questa classe produce il seguente output sullo schermo:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-5-1">1</a></span>
+<span class="normal"><a href="#__codelineno-5-2">2</a></span>
+<span class="normal"><a href="#__codelineno-5-3">3</a></span>
+<span class="normal"><a href="#__codelineno-5-4">4</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1"></a>Json={&quot;nom&quot;:&quot;Denis&quot;,&quot;prenom&quot;:&quot;Paul&quot;,&quot;age&quot;:40}
+<a id="__codelineno-5-2" name="__codelineno-5-2"></a>Personne=Personne[Denis, Paul, 40]
+<a id="__codelineno-5-3" name="__codelineno-5-3"></a>Json personnes=[{&quot;nom&quot;:&quot;Denis&quot;,&quot;prenom&quot;:&quot;Paul&quot;,&quot;age&quot;:40},{&quot;nom&quot;:&quot;Radot&quot;,&quot;prenom&quot;:&quot;Virginie&quot;,&quot;age&quot;:20}]
+<a id="__codelineno-5-4" name="__codelineno-5-4"></a>Json hpersonnes={&quot;2&quot;:{&quot;nom&quot;:&quot;Radot&quot;,&quot;prenom&quot;:&quot;Virginie&quot;,&quot;age&quot;:20},&quot;1&quot;:{&quot;nom&quot;:&quot;Denis&quot;,&quot;prenom&quot;:&quot;Paul&quot;,&quot;age&quot;:40}}
+</code></pre></div></td></tr></table></div>
+<p>Punti chiave dell&#x27;esempio:</p>
+<ul>
+  <li>l&#x27;oggetto [ObjectMapper] necessario per le trasformazioni JSON/Object: riga 11;
+  </li>
+  <li>la trasformazione [Person] --&gt; JSON: riga 17;
+  </li>
+  <li>la trasformazione da JSON a [Person]: riga 20;
+  </li>
+  <li>l&#x27;eccezione [IOException] generata da entrambi i metodi: riga 13.
+  </li>
+</ul>
+
+<p><a id="refheading1315181394789306"></a>
+<a id="wampserver"></a></p>
+<h2 id="615-installazione-di-wampserver">6.15. <span style="color: #4f81bd">Installazione di [ WampServer]</span></h2>
+<p>[WampServer] è una suite di software per lo sviluppo in PHP / MySQL / Apache su un computer Windows. Lo useremo esclusivamente per il DBMS MySQL.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001B800000143AA2F6C9E.png" width="264" height="194" style="display:inline-block; margin:4px;width:6.99cm;height:5.131cm;" class="odt-zoomable" data-zoom-src="images/10000000000001B800000143AA2F6C9E.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001DE0000012785F93F1B.png" width="334" height="206" style="display:inline-block; margin:4px;width:8.849cm;height:5.461cm;" class="odt-zoomable" data-zoom-src="images/10000000000001DE0000012785F93F1B.png" /></td></tr></table>
+
+<ul>
+  <li>Sul sito web di [WampServer] [1], scegli la versione appropriata [2],
+  </li>
+  <li>Il file eseguibile scaricato è un programma di installazione. Durante l&#x27;installazione ti verranno richieste diverse informazioni. Queste non riguardano MySQL, quindi puoi ignorarle. Al termine dell&#x27;installazione appare la finestra [3]. Avvia [WampServer],
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000A100000087786C9D26.png" width="113" height="94" style="display:inline-block; margin:4px;width:2.979cm;height:2.498cm;" class="odt-zoomable" data-zoom-src="images/10000000000000A100000087786C9D26.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000D700000130F483B199.png" width="150" height="213" style="display:inline-block; margin:4px;width:3.979cm;height:5.627cm;" class="odt-zoomable" data-zoom-src="images/10000000000000D700000130F483B199.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>in [4], l&#x27;icona [WampServer] appare nella barra delle applicazioni in basso a destra dello schermo [4],
+  </li>
+  <li>quando si fa clic su di essa, appare il menu [5]. Consente di gestire il server Apache e il DBMS MySQL. Per gestire quest&#x27;ultimo, utilizzare l&#x27;opzione [PhpMyAdmin],
+  </li>
+  <li>che apre la finestra mostrata di seguito,
+  </li>
+</ul>
+
+<p><img src="images/10000000000003C600000186DE03B7E4.png" width="580" height="234" style="width:15.341cm;height:6.195cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003C600000186DE03B7E4.png" /></p>
+<p>Forniremo alcuni dettagli sull&#x27;utilizzo di [PhpMyAdmin]. Nel documento mostriamo come utilizzarlo.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Questo tutorial scritto da <strong>Serge Tahé</strong> è reso disponibile al pubblico secondo i termini della
+<em>Creative Commons Attribuzione – Non commerciale –
+ShareAlike 3.0 Unported</em>.
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
